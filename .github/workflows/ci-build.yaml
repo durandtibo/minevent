@@ -46,7 +46,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
           activate-environment: true
       - name: Verify Build
-        uses: durandtibo/verify-uv-build-action@1382439a503a75556110121e27bbbff503e5c734 # ratchet:durandtibo/verify-uv-build-action@v0.1.1
+        uses: durandtibo/verify-uv-build-action@666b82079954be2e7d42d2dd6b55ef66ef1a2776 # ratchet:durandtibo/verify-uv-build-action@v0.1.2
         with:
           package-name: ${{ needs.get-metadata.outputs.name }}
           dist-type: ${{ matrix.dist-type }}
